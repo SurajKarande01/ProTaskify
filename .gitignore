@@ -1,0 +1,23 @@
+# Maven target directory
+target/
+**/target/
+
+# IDE / Editor configurations
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+
+# Local configuration overrides
+.env
+.env.local
